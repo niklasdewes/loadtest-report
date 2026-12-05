@@ -7,7 +7,12 @@ def report(file: str):
     """
     Generate a report from the given load test result file.
     """
-    print(f"Generating report from {file}...")
+
+    with open(file, "r") as f:
+        data = f.read()
+
+    print("File content:")
+    print(data)
 
 if __name__ == "__main__":
     app()
